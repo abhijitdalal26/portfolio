@@ -1,5 +1,4 @@
 export function ProjectVideo({ src, poster, portrait, fill }: { src: string; poster?: string; portrait?: boolean; fill?: boolean }) {
-  const webm = src.replace(/\.mp4$/, ".webm");
   if (fill) {
     return (
       <video
@@ -17,7 +16,6 @@ export function ProjectVideo({ src, poster, portrait, fill }: { src: string; pos
           background: "#0b0e14",
         }}
       >
-        <source src={webm} type="video/webm" />
         <source src={src} type="video/mp4" />
       </video>
     );
@@ -38,7 +36,6 @@ export function ProjectVideo({ src, poster, portrait, fill }: { src: string; pos
         background: portrait ? "#0b0e14" : undefined,
       }}
     >
-      <source src={webm} type="video/webm" />
       <source src={src} type="video/mp4" />
     </video>
   );
