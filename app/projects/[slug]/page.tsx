@@ -110,30 +110,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
             </div>
           </FadeUp>
 
-          {project.heroYouTube ? (
-            <>
-              <FadeUp>
-                <div style={{ position: "relative", borderRadius: 16, overflow: "hidden", border: "1px solid var(--line)", background: "var(--panel)", marginBottom: 32, aspectRatio: "16 / 9" }}>
-                  <iframe
-                    src={`https://www.youtube-nocookie.com/embed/${project.heroYouTube}?rel=0`}
-                    title={`${project.title} launch video`}
-                    loading="lazy"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    allowFullScreen
-                    style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }}
-                  />
-                </div>
-              </FadeUp>
-              <FadeUp>
-                <div style={{ display: "flex", flexDirection: "column", gap: 16, marginBottom: 28 }}>
-                  {project.story.map((p, i) => (
-                    <p key={i} style={{ fontSize: 16, lineHeight: 1.7, color: "var(--ink)" }}>{p}</p>
-                  ))}
-                </div>
-              </FadeUp>
-            </>
-          ) : project.heroEmbed ? (
+          {project.heroEmbed ? (
             <FadeUp>
               <a
                 href={project.heroEmbed}
