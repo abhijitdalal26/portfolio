@@ -91,6 +91,8 @@ export const projects: Project[] = [
     github: "https://github.com/abhijitdalal26/cliptrail",
     liveDemo: "https://abhijitdalal26.github.io/cliptrail/",
     liveDemoLabel: "Visit the site",
+    heroVideo: "/projects/cliptrail/cliptrail-launch.mp4",
+    heroVideoPoster: "/projects/cliptrail/cliptrail-launch-poster.jpg",
     heroImage: "/projects/cliptrail/cliptrail.png",
     thumbnail: "/projects/cliptrail/cliptrail.png",
     links: [
