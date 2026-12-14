@@ -72,13 +72,8 @@ export function World0Banner() {
         onPointerLeave={() => { video.current!.style.translate = ""; }}
       >
         <h2>World0</h2>
-        <p>What if companies were countries?</p>
-        <p>Explore 400+ companies as islands in an interactive 3D world.</p>
-        <span>Explore World0
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <path d="M5 19 19 5M5 5h14v14" />
-          </svg>
-        </span>
+        <p>A 3D world where every company is an island, reflecting its scale, people and what it builds.</p>
+        <span>Explore World0</span>
       </a>
       <button ref={control} type="button" aria-label={playing ? "Pause flyover" : "Play flyover"}>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
