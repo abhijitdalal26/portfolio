@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { World0Banner } from "@/components/World0Banner";
 import { HomeHero } from "@/components/HomeHero";
 import { FadeUp } from "@/components/FadeUp";
 import { ProjectCard } from "@/components/ProjectCard";
@@ -73,6 +74,8 @@ export default async function Home() {
 
       {/* ── Projects ─────────────────────────────────────── */}
       <div className="page-wrap s-pb-20 home-intro-wrap">
+
+        <World0Banner />
 
         {current.length > 0 && (
           <>

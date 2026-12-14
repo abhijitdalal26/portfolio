@@ -1,0 +1,115 @@
+.banner {
+  position: relative;
+  scroll-margin-top: 130px;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 24px;
+  margin-bottom: clamp(44px, 5vw, 72px);
+  background: #07364a;
+  color: white;
+}
+
+.banner video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% center;
+  transition: scale 900ms ease, translate 650ms ease-out;
+  z-index: -1;
+}
+
+.banner a {
+  display: block;
+  padding: clamp(36px, 4vw, 60px);
+  background: linear-gradient(95deg, #021c30f5, #03263bdd 24%, #062c438a 44%, transparent 68%);
+  color: inherit;
+  text-decoration: none;
+}
+
+.banner h2 {
+  font-size: clamp(54px, 6vw, 82px);
+  line-height: 1;
+  letter-spacing: -0.065em;
+  font-weight: 650;
+  margin-bottom: 20px;
+}
+
+.banner p {
+  font-size: clamp(17px, 1.6vw, 22px);
+  font-weight: 550;
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+}
+
+.banner p + p {
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  max-width: 34ch;
+  line-height: 1.5;
+  margin-top: 7px;
+  color: #eefaff;
+}
+
+.banner span, .banner button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
+}
+
+.banner span {
+  background: white;
+  color: #092538;
+  font-weight: 600;
+  font-size: 15px;
+  gap: 12px;
+  padding: 13px 21px;
+  margin-top: 28px;
+}
+
+.banner button {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  width: 40px;
+  height: 40px;
+  color: white;
+  background: #031d32aa;
+  border: 1px solid #ffffff70;
+  cursor: pointer;
+}
+
+.banner button:hover { background: #031d32; }
+.banner a:focus-visible { outline: 3px solid white; outline-offset: -6px; border-radius: inherit; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .banner:has(a:hover) video { scale: 1.055; }
+  .banner span svg { transition: transform 250ms; }
+  .banner a:hover svg { transform: translate(2px, -2px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner video { translate: none !important; }
+}
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  .banner a {
+    background: linear-gradient(95deg, #021c30f5, #03263bc9 43%, transparent 70%);
+  }
+}
+
+@media (max-width: 760px) {
+  .banner { border-radius: 18px; }
+  .banner video { height: 66%; object-position: 72% center; }
+  .banner a {
+    padding: 192px 22px 26px;
+    background: linear-gradient(transparent 20%, #07364aee 54%, #07364a 65%);
+  }
+  .banner h2 { margin-bottom: 14px; }
+  .banner p + p { font-size: 15px; }
+  .banner span { margin-top: 20px; }
+  .banner button { top: 12px; right: 12px; }
+}
