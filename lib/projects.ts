@@ -6,6 +6,8 @@ export type Project = {
   tagline: string;
   order: number;
   status: "current" | "done";
+  /** true = kept in the data but not shown anywhere (cards, detail page, sitemap) */
+  hidden?: boolean;
   kind: string;
   tags: string[];
   blurb: string;
@@ -35,7 +37,7 @@ export type Project = {
   recommenderDemoLabel?: string;
 };
 
-export const projects: Project[] = [
+const allProjects: Project[] = [
   {
     slug: "hacksmedia",
     title: "HacksMedia",
@@ -637,6 +639,7 @@ slug: "smart-agriculture-advisory-system",
   },
   {
     slug: "skydrift",
+    hidden: true,
     title: "Skydrift",
     tagline: "A Relaxing Browser Flight Sim",
     order: 1,
@@ -709,6 +712,8 @@ slug: "smart-agriculture-advisory-system",
     ],
   },
 ];
+
+export const projects: Project[] = allProjects.filter((p) => !p.hidden);
 
 export function getProject(slug: string) {
   return projects.find((p) => p.slug === slug);
