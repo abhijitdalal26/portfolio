@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/site";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXRemote } from "next-mdx-remote/rsc";
@@ -19,11 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  return {
-    title: post.title,
-    description: post.description,
-    alternates: { canonical: `/blog/${slug}` },
-  };
+  return pageMetadata(`/blog/${slug}`, post.title, post.description, undefined, true);
 }
 
 export default async function BlogPost({ params }: Props) {

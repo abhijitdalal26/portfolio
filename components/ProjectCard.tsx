@@ -1,35 +1,20 @@
-"use client";
-
-import Image from "next/image";
 import Link from "next/link";
-import { useRef, useCallback } from "react";
 import type { Project } from "@/lib/projects";
+import { ProjectImage } from "./ProjectImage";
+import { GlowCard } from "./GlowCard";
 
 export function ProjectCard({ project }: { project: Project }) {
-  const ref = useRef<HTMLDivElement>(null);
-  const onMouseMove = useCallback((e: React.MouseEvent) => {
-    if (!ref.current) return;
-    const r = ref.current.getBoundingClientRect();
-    ref.current.style.setProperty("--gx", `${e.clientX - r.left}px`);
-    ref.current.style.setProperty("--gy", `${e.clientY - r.top}px`);
-  }, []);
-
   const thumb = project.thumbnail ?? project.heroImage ?? project.screenshots?.[0];
 
   return (
-    <Link href={`/projects/${project.slug}`} style={{ textDecoration: "none", display: "block", height: "100%" }}>
-      <div
-        ref={ref}
-        className="glow-card"
-        onMouseMove={onMouseMove}
-        style={{ background: "var(--panel)", border: "1px solid var(--line)", borderRadius: 16, overflow: "hidden", display: "flex", flexDirection: "column", height: "100%" }}
-      >
+    <Link prefetch={false} href={`/projects/${project.slug}`} style={{ textDecoration: "none", display: "block", height: "100%" }}>
+      <GlowCard>
         {project.cardPreview ? (
           <div style={{ padding: "12px 12px 0" }}>
             <div style={{ display: "flex", height: 280, borderRadius: 8, overflow: "hidden", position: "relative" }}>
               {project.cardPreview.images.map((src, i) => (
                 <div key={src} style={{ flex: 1, position: "relative", borderRight: i === 0 ? "1px solid var(--line)" : "none" }}>
-                  <Image src={src} alt="" fill style={{ objectFit: "cover" }} sizes="(max-width: 720px) 50vw, 280px" />
+                  <ProjectImage src={src} alt="" fill sizes="(max-width: 720px) 50vw, 280px" />
                 </div>
               ))}
             </div>
@@ -37,7 +22,7 @@ export function ProjectCard({ project }: { project: Project }) {
         ) : thumb && (
           <div style={{ height: 280, padding: "12px 12px 0", position: "relative" }}>
             <div style={{ width: "100%", height: "100%", borderRadius: 8, overflow: "hidden", position: "relative" }}>
-              <Image src={thumb} alt={project.title} fill style={{ objectFit: "cover", objectPosition: "top" }} sizes="(max-width: 720px) 100vw, 560px" />
+              <ProjectImage src={thumb} alt={project.title} fill top sizes="(max-width: 720px) calc(100vw - 66px), (max-width: 1240px) calc(50vw - 86px), 540px" />
             </div>
           </div>
         )}
@@ -60,7 +45,7 @@ export function ProjectCard({ project }: { project: Project }) {
             {project.blurb}
           </p>
         </div>
-      </div>
+      </GlowCard>
     </Link>
   );
 }

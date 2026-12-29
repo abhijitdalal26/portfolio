@@ -4,7 +4,7 @@ export function ProjectVideo({ src, poster, portrait, fill }: { src: string; pos
       <video
         controls
         playsInline
-        preload="metadata"
+        preload={poster ? "none" : "metadata"}
         poster={poster}
         style={{
           position: "absolute",
@@ -24,7 +24,7 @@ export function ProjectVideo({ src, poster, portrait, fill }: { src: string; pos
     <video
       controls
       playsInline
-      preload="metadata"
+      preload={poster ? "none" : "metadata"}
       poster={poster}
       style={{
         width: "100%",

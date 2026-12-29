@@ -1,0 +1,496 @@
+{
+  "/projects/autonomous-racing-using-rl/checkpoint-rewards.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      "/previews/f2870fffc24850f9.webp 480w",
+      "/previews/086c08f87652265a.webp 760w",
+      "/previews/56c87640cc931ea2.webp 1120w"
+    ]
+  },
+  "/projects/autonomous-racing-using-rl/entropy-loss.webp": {
+    "width": 3000,
+    "height": 1800,
+    "variants": [
+      "/previews/19b6b29caa7d7cb9.webp 480w",
+      "/previews/e92d492a2a07de84.webp 760w",
+      "/previews/2cb5f6ad97c8039b.webp 1120w",
+      "/previews/71219bee9417044e.webp 1520w"
+    ]
+  },
+  "/projects/autonomous-racing-using-rl/gym-early.webp": {
+    "width": 600,
+    "height": 400,
+    "variants": []
+  },
+  "/projects/autonomous-racing-using-rl/gym-mid.webp": {
+    "width": 600,
+    "height": 400,
+    "variants": []
+  },
+  "/projects/autonomous-racing-using-rl/gym-solved.webp": {
+    "width": 600,
+    "height": 400,
+    "variants": []
+  },
+  "/projects/autonomous-racing-using-rl/hero.webp": {
+    "width": 1288,
+    "height": 627,
+    "variants": [
+      "/previews/2920579e0ba03289.webp 480w",
+      "/previews/92bed961469fd315.webp 760w"
+    ]
+  },
+  "/projects/autonomous-racing-using-rl/reward-curve.webp": {
+    "width": 3000,
+    "height": 1800,
+    "variants": [
+      "/previews/6690a428a76e9cf6.webp 480w",
+      "/previews/b2df02037240fc5b.webp 760w",
+      "/previews/f569ed89a0819930.webp 1120w",
+      "/previews/30cf9915880fbb41.webp 1520w"
+    ]
+  },
+  "/projects/autonomous-racing-using-rl/runtime-breakdown.webp": {
+    "width": 1800,
+    "height": 1000,
+    "variants": []
+  },
+  "/projects/autonomous-racing-using-rl/unity-training-log.png": {
+    "width": 1473,
+    "height": 455,
+    "variants": [
+      "/previews/21150e25d6d43da8.webp 480w",
+      "/previews/31e9ecaa2a8f0f43.webp 760w"
+    ]
+  },
+  "/projects/bookscroller/demo-poster.webp": {
+    "width": 414,
+    "height": 848,
+    "variants": []
+  },
+  "/projects/bookscroller/logo.webp": {
+    "width": 900,
+    "height": 437,
+    "variants": [
+      "/previews/af937798b5bb4ba9.webp 480w"
+    ]
+  },
+  "/projects/cliptrail/cliptrail-launch-poster.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": []
+  },
+  "/projects/cliptrail/cliptrail.png": {
+    "width": 1200,
+    "height": 630,
+    "variants": [
+      "/previews/d3e57e824e1a976b.webp 480w",
+      "/previews/080145181f04e333.webp 760w",
+      "/previews/79c436507b3d623b.webp 1120w"
+    ]
+  },
+  "/projects/earth-economy/history.png": {
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      "/previews/aaa0e469a2f1d112.webp 480w",
+      "/previews/101a86e1b4234708.webp 760w",
+      "/previews/e191639bc122530d.webp 1120w"
+    ]
+  },
+  "/projects/earth-economy/overview.png": {
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      "/previews/ee91b83170242529.webp 480w",
+      "/previews/30f9bb1f295e8ce4.webp 760w",
+      "/previews/4a50d650fb6ac246.webp 1120w"
+    ]
+  },
+  "/projects/earth-economy/world-map.png": {
+    "width": 1640,
+    "height": 923,
+    "variants": [
+      "/previews/3229031e885e0ce9.webp 480w",
+      "/previews/bc0962642d65e7fb.webp 760w",
+      "/previews/806ba6cdb08e32ea.webp 1120w",
+      "/previews/ac23feffde45bb97.webp 1520w"
+    ]
+  },
+  "/projects/hacksmedia/about.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/d126b3ea8ced9ebb.webp 480w",
+      "/previews/d24a93da061f87ed.webp 760w",
+      "/previews/5ea8f7e4c569e9d3.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/book.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/9520d033710ecb38.webp 480w",
+      "/previews/270741d3f0c1bdbf.webp 760w",
+      "/previews/1c7fe2b4a161e924.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/books.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/46d7fe729705b3c3.webp 480w",
+      "/previews/3c6f075a92707786.webp 760w",
+      "/previews/217296ca03336956.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/episode.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/48f27ed7ee74544a.webp 480w",
+      "/previews/b53ef7395bcb3558.webp 760w",
+      "/previews/fc9c5a2d16ed4b7e.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/home.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/bc1807020aba462b.webp 480w",
+      "/previews/9325fd1f4e0ab566.webp 760w",
+      "/previews/e7669aee2dac1b87.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/logo.png": {
+    "width": 512,
+    "height": 512,
+    "variants": []
+  },
+  "/projects/hacksmedia/podcasts.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/df94ceb21cba3023.webp 480w",
+      "/previews/28e25b55466fa585.webp 760w",
+      "/previews/6c3fdf52d86e6388.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/quotes-shelf.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/1c34cd06ed41e057.webp 480w",
+      "/previews/bb4f7a17766ce453.webp 760w",
+      "/previews/984251b58ef56726.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/search.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/d5ba189eb3a59935.webp 480w",
+      "/previews/46abda6b39bfef1a.webp 760w",
+      "/previews/6d6995b4de0333f1.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/topic.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/35286589edf66af4.webp 480w",
+      "/previews/39d09e19bd7f0bdf.webp 760w",
+      "/previews/a84e76ff08047f76.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/topics.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/93923303801e317a.webp 480w",
+      "/previews/051e4f1c147ea94a.webp 760w",
+      "/previews/d98d38ebb3a9e64a.webp 1120w"
+    ]
+  },
+  "/projects/hacksmedia/watch.webp": {
+    "width": 1440,
+    "height": 900,
+    "variants": [
+      "/previews/0b27237cdce6a504.webp 480w",
+      "/previews/413a05f578ef8ffd.webp 760w",
+      "/previews/ac3e273a132dc2ce.webp 1120w"
+    ]
+  },
+  "/projects/harry-potter-gpt/diagram1.webp": {
+    "width": 1410,
+    "height": 1700,
+    "variants": [
+      "/previews/d8c95e2f1834eebf.webp 480w"
+    ]
+  },
+  "/projects/harry-potter-gpt/diagram2.webp": {
+    "width": 1410,
+    "height": 2238,
+    "variants": [
+      "/previews/bf4f56b64c088892.webp 480w",
+      "/previews/e70660c918585f46.webp 760w"
+    ]
+  },
+  "/projects/harry-potter-gpt/diagram3.webp": {
+    "width": 1410,
+    "height": 1078,
+    "variants": [
+      "/previews/43a3394616040be2.webp 480w",
+      "/previews/4bed023b349b9d16.webp 760w"
+    ]
+  },
+  "/projects/harry-potter-gpt/hero.webp": {
+    "width": 768,
+    "height": 1302,
+    "variants": [
+      "/previews/20e779d34df1898d.webp 480w"
+    ]
+  },
+  "/projects/ml-projects/MNIST-arcitecture.webp": {
+    "width": 738,
+    "height": 396,
+    "variants": []
+  },
+  "/projects/ml-projects/intro.webp": {
+    "width": 3056,
+    "height": 2180,
+    "variants": [
+      "/previews/45ba1f2aa4b3b514.webp 480w",
+      "/previews/db398fae655e1c04.webp 760w",
+      "/previews/191451b4c6a0588d.webp 1120w"
+    ]
+  },
+  "/projects/ml-projects/mnist-demo.webp": {
+    "width": 1917,
+    "height": 1016,
+    "variants": []
+  },
+  "/projects/movie-vector-galaxy/intro.webp": {
+    "width": 1916,
+    "height": 1018,
+    "variants": [
+      "/previews/82cd0da468a3b8e3.webp 480w",
+      "/previews/6357b552295b41fb.webp 760w",
+      "/previews/032fab1a8e8b5fbe.webp 1120w"
+    ]
+  },
+  "/projects/pawvision/cat.webp": {
+    "width": 278,
+    "height": 370,
+    "variants": []
+  },
+  "/projects/pawvision/dog.webp": {
+    "width": 443,
+    "height": 450,
+    "variants": []
+  },
+  "/projects/pawvision/logo.webp": {
+    "width": 1024,
+    "height": 1024,
+    "variants": []
+  },
+  "/projects/pawvision/training-loss-curves.webp": {
+    "width": 2400,
+    "height": 1200,
+    "variants": [
+      "/previews/01047c3794ced830.webp 480w",
+      "/previews/0cb37da6ba10dd77.webp 760w",
+      "/previews/2b0de90700002850.webp 1120w",
+      "/previews/97d684bdbb391d02.webp 1520w"
+    ]
+  },
+  "/projects/pawvision/validation-detections-grid.webp": {
+    "width": 1920,
+    "height": 1280,
+    "variants": [
+      "/previews/8516ce8656d04aad.webp 480w",
+      "/previews/687e50555fe5f070.webp 760w",
+      "/previews/766d9fe436c28d92.webp 1120w"
+    ]
+  },
+  "/projects/play-store-app-analysis/chart-best-worst-rated.webp": {
+    "width": 1415,
+    "height": 1088,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-bigtech-dominance.webp": {
+    "width": 1414,
+    "height": 1088,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-business-model-shift.webp": {
+    "width": 1253,
+    "height": 770,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-category-shift.webp": {
+    "width": 1414,
+    "height": 1088,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-category-volume-2022.webp": {
+    "width": 1415,
+    "height": 1248,
+    "variants": [
+      "/previews/ce88c374b1ff308f.webp 480w",
+      "/previews/1dc6c688dd70c45a.webp 760w"
+    ]
+  },
+  "/projects/play-store-app-analysis/chart-content-rating.webp": {
+    "width": 1093,
+    "height": 770,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-monetization-mix.webp": {
+    "width": 1730,
+    "height": 1008,
+    "variants": [
+      "/previews/4a53d19c9035600d.webp 480w",
+      "/previews/3fc050dff0ffbf2b.webp 760w",
+      "/previews/1bb160c5d1d5d205.webp 1120w"
+    ]
+  },
+  "/projects/play-store-app-analysis/chart-price-distribution.webp": {
+    "width": 1734,
+    "height": 688,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-release-trend.webp": {
+    "width": 1571,
+    "height": 848,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-score-by-country.webp": {
+    "width": 1254,
+    "height": 848,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/chart-visibility.webp": {
+    "width": 1415,
+    "height": 1008,
+    "variants": []
+  },
+  "/projects/play-store-app-analysis/logo.webp": {
+    "width": 3700,
+    "height": 2000,
+    "variants": [
+      "/previews/534b66a1e86d8f68.webp 480w",
+      "/previews/2a35893691b1d0e8.webp 760w",
+      "/previews/47da16d874bb4ebe.webp 1120w",
+      "/previews/d7e49f4e206ff47f.webp 1520w"
+    ]
+  },
+  "/projects/pytorch-transformer/attention-is-all-you-need.png": {
+    "width": 1017,
+    "height": 860,
+    "variants": [
+      "/previews/cf3888f5ad63a750.webp 480w",
+      "/previews/22b8326834bc9744.webp 760w"
+    ]
+  },
+  "/projects/pytorch-transformer/attention.png": {
+    "width": 2100,
+    "height": 616,
+    "variants": [
+      "/previews/486c9b32b3b510d2.webp 480w",
+      "/previews/1399db59550d3f6b.webp 760w",
+      "/previews/24893d2e1c997e01.webp 1120w",
+      "/previews/4b718b4e53294621.webp 1520w"
+    ]
+  },
+  "/projects/pytorch-transformer/overfitting.png": {
+    "width": 1500,
+    "height": 825,
+    "variants": [
+      "/previews/00076dc8e727dfb9.webp 480w",
+      "/previews/c36018d82eade6b0.webp 760w",
+      "/previews/50c962c06c2de8fe.webp 1120w"
+    ]
+  },
+  "/projects/pytorch-transformer/val-bleu.png": {
+    "width": 1350,
+    "height": 750,
+    "variants": [
+      "/previews/17bf9604f0fbfe79.webp 480w",
+      "/previews/79c0b80515f8c2f8.webp 760w",
+      "/previews/2637e04231933c04.webp 1120w"
+    ]
+  },
+  "/projects/smart-agriculture-advisory-system/architecture-diagram.webp": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      "/previews/295b57be3ad0045a.webp 480w",
+      "/previews/712eca178907ca64.webp 760w",
+      "/previews/2058b4ba6255713b.webp 1120w"
+    ]
+  },
+  "/projects/smart-agriculture-advisory-system/dashboard-historical-analytics.webp": {
+    "width": 1650,
+    "height": 1275,
+    "variants": []
+  },
+  "/projects/smart-agriculture-advisory-system/dashboard-live-sensors.webp": {
+    "width": 1650,
+    "height": 1275,
+    "variants": []
+  },
+  "/projects/smart-agriculture-advisory-system/dashboard-manual-input.webp": {
+    "width": 1650,
+    "height": 1275,
+    "variants": []
+  },
+  "/projects/smart-agriculture-advisory-system/dashboard-ml-predictions.webp": {
+    "width": 1650,
+    "height": 1275,
+    "variants": [
+      "/previews/e7e1f68d5807d1d7.webp 480w",
+      "/previews/4e1754c3e2cf043e.webp 760w",
+      "/previews/06f70193455e630b.webp 1120w"
+    ]
+  },
+  "/projects/smart-agriculture-advisory-system/dashboard-overview.webp": {
+    "width": 1650,
+    "height": 1275,
+    "variants": [
+      "/previews/ee2b02dd330bde41.webp 480w",
+      "/previews/d2ebcf5b373f72bb.webp 760w",
+      "/previews/16e3a0f8e44f975b.webp 1120w"
+    ]
+  },
+  "/projects/smart-agriculture-advisory-system/dashboard-weather-forecast.webp": {
+    "width": 1650,
+    "height": 1275,
+    "variants": []
+  },
+  "/projects/smart-agriculture-advisory-system/hardware-circuit-diagram.webp": {
+    "width": 1754,
+    "height": 1241,
+    "variants": [
+      "/previews/1d909cc780289584.webp 480w",
+      "/previews/f49359dd351b9829.webp 760w",
+      "/previews/dfacb1147cf8a69f.webp 1120w"
+    ]
+  },
+  "/projects/smart-agriculture-advisory-system/physical-setup.webp": {
+    "width": 1300,
+    "height": 1328,
+    "variants": [
+      "/previews/dfa8af2942ec9159.webp 480w",
+      "/previews/8540156c6644b7a4.webp 760w"
+    ]
+  },
+  "/projects/smart-agriculture-advisory-system/telegram-bot-chat.webp": {
+    "width": 738,
+    "height": 1549,
+    "variants": [
+      "/previews/e06afda3325c55f9.webp 480w"
+    ]
+  }
+}

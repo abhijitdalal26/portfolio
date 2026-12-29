@@ -19,7 +19,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const projectRoutes = projects.map((project) => ({
     url: `${BASE_URL}/projects/${project.slug}`,
-    lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
@@ -27,23 +26,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: BASE_URL,
-      lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 1,
     },
     {
       url: `${BASE_URL}/blog`,
-      lastModified: new Date(),
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/about`,
-      lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.5,
     },
     ...postRoutes,
     ...projectRoutes,
+    { url: `${BASE_URL}/projects/harry-potter-gpt/chat` },
   ];
 }

@@ -4,14 +4,19 @@ import { useEffect, useRef, useState } from "react";
 
 export function ScreenshotCarousel({ images }: { images: string[] }) {
   const [index, setIndex] = useState(0);
+  const container = useRef<HTMLDivElement>(null);
   const pausedRef = useRef(false);
 
   useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let visible = false;
+    const observer = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; });
+    observer.observe(container.current!);
     const id = setInterval(() => {
-      if (pausedRef.current) return;
+      if (!visible || document.hidden || motion.matches || pausedRef.current) return;
       setIndex((i) => (i + 1) % images.length);
     }, 4000);
-    return () => clearInterval(id);
+    return () => { observer.disconnect(); clearInterval(id); };
   }, [images.length]);
 
   const goTo = (i: number) => {
@@ -22,12 +27,13 @@ export function ScreenshotCarousel({ images }: { images: string[] }) {
 
   return (
     <div
+      ref={container}
       className="shot-slideshow"
       onMouseEnter={() => { pausedRef.current = true; }}
       onMouseLeave={() => { pausedRef.current = false; }}
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img key={index} src={images[index]} alt="" className="shot-slide" />
+      <img key={index} src={images[index]} loading="lazy" alt={`Screenshot ${index + 1} of ${images.length}`} className="shot-slide" />
 
       <button type="button" aria-label="Previous screenshot" className="shot-nav shot-nav-prev" onClick={() => goTo(index - 1)}>
         <svg width={16} height={16} viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M10 3L5 8l5 5" /></svg>

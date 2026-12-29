@@ -42,7 +42,7 @@ export function Nav() {
             {links.map(({ href, label, isActive }) => {
               const active = isActive(pathname);
               return (
-                <Link key={href} href={href} className={`nav-link${active ? " nav-link-active" : ""}`}>
+                <Link prefetch={false} key={href} href={href} className={`nav-link${active ? " nav-link-active" : ""}`}>
                   {label}
                 </Link>
               );
@@ -80,7 +80,7 @@ export function Nav() {
           {links.map(({ href, label, isActive }) => {
             const active = isActive(pathname);
             return (
-              <Link key={href} href={href} className={`nav-mobile-link${active ? " nav-link-active" : ""}`}>
+              <Link prefetch={false} key={href} href={href} className={`nav-mobile-link${active ? " nav-link-active" : ""}`}>
                 {label}
               </Link>
             );

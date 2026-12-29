@@ -1,5 +1,7 @@
+import { pageMetadata, SITE_URL } from "@/lib/site";
 import type { Metadata } from "next";
-import Image from "next/image";
+import { ProjectImage } from "@/components/ProjectImage";
+import { ChartFrame } from "@/components/ChartFrame";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { projects, getProject } from "@/lib/projects";
@@ -46,11 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const project = getProject(slug);
   if (!project) return {};
-  return {
-    title: project.title,
-    description: project.blurb,
-    alternates: { canonical: `/projects/${slug}` },
-  };
+  return pageMetadata(`/projects/${slug}`, project.title, project.blurb, project.thumbnail ?? project.heroImage);
 }
 
 export default async function ProjectDetail({ params }: { params: Promise<{ slug: string }> }) {
@@ -58,8 +56,19 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
   const project = getProject(slug);
   if (!project) notFound();
 
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: project.title,
+    description: project.blurb,
+    url: `${SITE_URL}/projects/${slug}`,
+    author: { "@type": "Person", name: "Abhijit Dalal", url: SITE_URL },
+    keywords: project.tags,
+  };
+
   return (
     <div style={{ background: "var(--bg)", minHeight: "100vh" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       <div className="page-wrap" style={{ paddingTop: 36, paddingBottom: 88 }}>
         <div style={{ maxWidth: 760, margin: "0 auto" }}>
 
@@ -197,7 +206,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
               {project.heroImage && (
                 <FadeUp>
                   <div style={{ borderRadius: 16, overflow: "hidden", border: "1px solid var(--line)", marginBottom: 40, position: "relative", aspectRatio: "16/9" }}>
-                    <Image src={project.heroImage} alt={project.title} fill priority style={{ objectFit: "cover" }} />
+                    <ProjectImage src={project.heroImage} alt={project.title} fill eager />
                   </div>
                 </FadeUp>
               )}
@@ -238,17 +247,11 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
                       <h3 style={{ fontFamily: "var(--sans)", fontSize: 18, fontWeight: 600, color: "var(--ink)", marginBottom: 10 }}>{d.title}</h3>
                       {d.embed ? (
                         <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid var(--line)", background: "var(--panel)", marginBottom: 18 }}>
-                          <iframe
-                            src={d.embed}
-                            title={d.title}
-                            loading="lazy"
-                            style={{ width: "100%", height: d.embedHeight ?? 560, border: "none", display: "block" }}
-                          />
+                          <ChartFrame src={d.embed} title={d.title} height={d.embedHeight ?? 560} />
                         </div>
                       ) : (
                         <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid var(--line)", background: "var(--panel)", marginBottom: 18, position: "relative", maxWidth: d.imageMaxWidth ?? "none", marginInline: d.imageMaxWidth ? "auto" : undefined }}>
-                          {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={d.image} alt={d.title} style={{ width: "100%", display: "block" }} />
+                          <ProjectImage src={d.image} alt={d.title} />
                         </div>
                       )}
                       <p style={{ fontSize: 15.5, color: "var(--ink)", lineHeight: 1.65, margin: 0 }}>{d.caption}</p>
@@ -274,8 +277,7 @@ export default async function ProjectDetail({ params }: { params: Promise<{ slug
                 <h2 style={{ fontFamily: "var(--sans)", fontSize: 24, fontWeight: 600, marginBottom: 16 }}>{project.openclaw.title}</h2>
                 <div style={{ display: "flex", gap: 24, alignItems: "flex-start", flexWrap: "wrap" }}>
                   <div style={{ borderRadius: 12, overflow: "hidden", border: "1px solid var(--line)", background: "var(--panel)", flexShrink: 0, width: project.openclaw.imageMaxWidth ?? 280, maxWidth: "100%" }}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={project.openclaw.image} alt={project.openclaw.title} style={{ width: "100%", display: "block" }} />
+                    <ProjectImage src={project.openclaw.image} alt={project.openclaw.title} sizes="300px" />
                   </div>
                   <p style={{ flex: "1 1 260px", fontSize: 15.5, color: "var(--ink)", lineHeight: 1.65, margin: 0 }}>{project.openclaw.caption}</p>
                 </div>

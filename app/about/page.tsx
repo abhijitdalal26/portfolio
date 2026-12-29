@@ -1,9 +1,10 @@
+import { pageMetadata } from "@/lib/site";
 import type { Metadata } from "next";
 import Image from "next/image";
 import { RESUME_URL } from "@/lib/resume";
 import { StackMarquees } from "@/components/StackMarquees";
 
-export const metadata: Metadata = { title: "About", alternates: { canonical: "/about" } };
+export const metadata: Metadata = pageMetadata("/about", "About Abhijit Dalal", "Meet Abhijit Dalal, an engineer in India building software and exploring machine learning.");
 
 export default function About() {
   return (

@@ -1,13 +1,10 @@
+import { pageMetadata } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HarryPotterChat } from "@/components/HarryPotterChat";
 import { StageComparison } from "@/components/StageComparison";
 
-export const metadata: Metadata = {
-  title: "Chat: Harry Potter GPT",
-  description: "Chat with the DPO-aligned Harry Potter GPT model, running entirely in your browser.",
-  alternates: { canonical: "/projects/harry-potter-gpt/chat" },
-};
+export const metadata: Metadata = pageMetadata("/projects/harry-potter-gpt/chat", "Chat with Harry Potter GPT", "Try Abhijit Dalal’s DPO-aligned language model directly in your browser.");
 
 export default function HarryPotterChatPage() {
   return (

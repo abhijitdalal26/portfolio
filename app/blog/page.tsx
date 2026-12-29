@@ -1,10 +1,11 @@
+import { pageMetadata } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllPosts, formatDate } from "@/lib/posts";
 import { getSubstackPosts, formatSubstackDate } from "@/lib/substack";
 import { JuliaHero } from "@/components/JuliaHero";
 
-export const metadata: Metadata = { title: "Blog", alternates: { canonical: "/blog" } };
+export const metadata: Metadata = pageMetadata("/blog", "Blog", "Read Abhijit Dalal’s writing on AI, software engineering and building products.");
 
 export default async function Blog() {
   const posts = getAllPosts();

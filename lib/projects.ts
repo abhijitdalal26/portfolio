@@ -147,6 +147,7 @@ const allProjects: Project[] = [
       { label: "Download APK", href: "https://github.com/abhijitdalal26/cats-vs-dogs-android-app/blob/main/PawVision.zip" },
     ],
     heroVideo: "/projects/pawvision/detecting-cat.mp4",
+    heroVideoPoster: "/projects/pawvision/demo-poster.webp",
     heroVideoPortrait: true,
     logo: "/projects/pawvision/logo.webp",
     cardPreview: {
@@ -395,6 +396,7 @@ slug: "smart-agriculture-advisory-system",
     blurb: "A car that learned to drive by crashing into walls thousands of times and slowly figuring out how not to. No lines of steering code, just trial, error, and a reward signal, first in 2D, then scaled up into a real Unity go-kart.",
     github: "https://github.com/abhijitdalal26/autonomous-racing-using-rl",
     heroVideo: "/projects/autonomous-racing-using-rl/demo.mp4",
+    heroVideoPoster: "/projects/autonomous-racing-using-rl/demo-poster.webp",
     thumbnail: "/projects/autonomous-racing-using-rl/hero.webp",
     story: [
       "This project builds a driving policy using reinforcement learning instead of writing any explicit steering logic, in two stages: first a 2D agent trained in Gymnasium's CarRacing-v3 environment, then a 3D agent trained inside a Unity go-kart simulation with real physics. Both are trained with PPO (Proximal Policy Optimization), learning purely from a reward for staying on track and a penalty for crashing, no hand-coded rules for when to turn or brake.",

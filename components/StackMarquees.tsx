@@ -32,7 +32,7 @@ function Marquee({ items, reverse = false }: { items: { label: string; color: st
         @keyframes mq-left { from { transform: translateX(0) } to { transform: translateX(-50%) } }
         @keyframes mq-right { from { transform: translateX(-50%) } to { transform: translateX(0) } }
       `}</style>
-      <div
+      <div className="stack-motion"
         style={{
           display: "flex",
           width: "max-content",
@@ -69,7 +69,7 @@ function Marquee({ items, reverse = false }: { items: { label: string; color: st
 
 export function StackMarquees() {
   return (
-    <div style={{ borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)" }}>
+    <div className="stack-strip" style={{ borderTop: "1px solid var(--line)", borderBottom: "1px solid var(--line)" }}>
       <div style={{ borderBottom: "1px solid var(--line)" }}>
         <div className="marquee-label" style={{ fontFamily: "var(--mono)", fontSize: 10, letterSpacing: 1.6, textTransform: "uppercase", color: "var(--faint)" }}>
           Areas
