@@ -1,104 +1,85 @@
 .banner {
+  --sea: #05273b;
   position: relative;
-  scroll-margin-top: 130px;
   isolation: isolate;
+  scroll-margin-top: 130px;
   overflow: hidden;
   border-radius: 24px;
   margin-bottom: clamp(44px, 5vw, 72px);
-  background: #07364a;
+  background: var(--sea);
   color: white;
 }
 
 .banner video {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  top: 0;
+  right: 0;
+  width: 68%;
   height: 100%;
   object-fit: cover;
-  object-position: 70% center;
-  transition: scale 900ms ease, translate 650ms ease-out;
+  object-position: 50% 80%;
   z-index: -1;
 }
 
-.banner a {
+.copy {
   display: block;
-  padding: clamp(36px, 4vw, 60px);
-  background: linear-gradient(95deg, #021c30f5, #03263bdd 24%, #062c438a 44%, transparent 68%);
   color: inherit;
   text-decoration: none;
+  padding: clamp(42px, 4.45vw, 66px);
+  background: linear-gradient(90deg, var(--sea) 32%, #05273be8 36%, #05273b59 48%, transparent 59%);
 }
 
 .banner h2 {
-  font-size: clamp(54px, 6vw, 82px);
-  line-height: 1;
-  letter-spacing: -0.065em;
-  font-weight: 650;
-  margin-bottom: 20px;
+  margin: 0 0 18px;
+  font-size: clamp(64px, 7vw, 94px);
+  line-height: .98;
+  letter-spacing: -.075em;
+  font-weight: 680;
 }
 
 .banner p {
-  font-size: clamp(17px, 1.45vw, 20px);
-  font-weight: 450;
-  letter-spacing: -0.02em;
-  max-width: 34ch;
-  line-height: 1.45;
-  text-wrap: balance;
-  color: #eefaff;
+  max-width: min(35ch, 39%);
+  font-size: clamp(16px, 1.4vw, 19px);
+  letter-spacing: -.015em;
+  line-height: 1.48;
+  color: #ecf7fa;
+  text-wrap: pretty;
 }
 
-.banner span, .banner button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.explore {
+  display: inline-block;
+  background: #eafffa;
+  color: #062839;
   border-radius: 100px;
-}
-
-.banner span {
-  background: white;
-  color: #092538;
-  font-weight: 600;
   font-size: 15px;
-  padding: 13px 21px;
-  margin-top: 28px;
+  font-weight: 600;
+  padding: 13px 22px;
+  margin-top: 26px;
 }
 
-.banner button {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  width: 40px;
-  height: 40px;
-  color: white;
-  background: #031d32aa;
-  border: 1px solid #ffffff70;
-  cursor: pointer;
-}
+.copy:hover .explore { background: #8ff5de; }
+.banner .copy:focus-visible { outline-offset: -6px; border-radius: inherit; }
 
-.banner button:hover { background: #031d32; }
-.banner a:focus-visible { outline: 3px solid white; outline-offset: -6px; border-radius: inherit; }
-
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .banner:has(a:hover) video { scale: 1.055; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .banner video { translate: none !important; }
-}
+.banner :focus-visible { outline-color: white; }
 
 @media (min-width: 761px) and (max-width: 1000px) {
-  .banner a {
-    background: linear-gradient(95deg, #021c30f5, #03263bc9 43%, transparent 70%);
-  }
+  .banner video { width: 66%; object-position: 58% center; }
+  .copy { background: linear-gradient(90deg, var(--sea) 34%, #05273bce 42%, transparent 64%); }
+  .banner p { max-width: 45%; }
 }
 
 @media (max-width: 760px) {
   .banner { border-radius: 18px; }
-  .banner video { height: 66%; object-position: 72% center; }
-  .banner a {
-    padding: 192px 22px 26px;
-    background: linear-gradient(transparent 20%, #07364aee 54%, #07364a 65%);
+  .banner video {
+    width: 100%;
+    height: clamp(226px, 58vw, 360px);
+    object-position: 64% 75%;
   }
-  .banner h2 { margin-bottom: 14px; }
-  .banner span { margin-top: 20px; }
-  .banner button { top: 12px; right: 12px; }
+  .copy {
+    padding: clamp(236px, 60vw, 370px) 23px 26px;
+    background: linear-gradient(transparent 81%, var(--sea) 100%) 0 0 / 100% clamp(226px, 58vw, 360px) no-repeat;
+  }
+  .banner h2 { font-size: 58px; margin: 0 0 14px; }
+  .banner p { max-width: 42ch; }
+  .explore { margin-top: 20px; }
 }
