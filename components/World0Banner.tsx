@@ -13,7 +13,6 @@ export function World0Banner() {
 
     function sync() {
       if (visible && !motion.matches) {
-        if (!clip.src) clip.src = "/world0-preview.mp4";
         // Autoplay policies may leave the still preview in place.
         void clip.play().catch(() => {});
       } else {
@@ -41,7 +40,11 @@ export function World0Banner() {
         aria-hidden="true"
         muted loop playsInline preload="none"
         poster="/world0-preview.webp"
-      />
+      >
+        <source src="/world0-preview-av1.mp4" type='video/mp4; codecs="av01.0.05M.08"' />
+        <source src="/world0-preview-hevc.mp4" type='video/mp4; codecs="hvc1"' />
+        <source src="/world0-preview.mp4" type="video/mp4" />
+      </video>
       <a
         className={styles.copy}
         href="https://abhijitdalal26.github.io/world0/"
