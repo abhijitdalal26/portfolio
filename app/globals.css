@@ -1069,9 +1069,20 @@ body {
 [data-theme-direction="to-dark"]::view-transition-new(root)  { z-index: 1; }
 
 @media (prefers-reduced-motion: reduce) {
-  .site-signature path { stroke-dashoffset: 0 !important; transition: none !important; }
+  .site-signature path { animation: none !important; }
   .stack-motion, .pulse-dot, .shot-slide { animation: none !important; }
 }
 
 /* Skip the offscreen marquee without collapsing its layout. */
 .stack-strip { content-visibility: auto; contain-intrinsic-size: auto 157px; }
+
+@keyframes draw-signature {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+.site-signature path { animation-name: draw-signature; animation-timing-function: cubic-bezier(.4,0,.2,1); animation-fill-mode: both; }
+.nav-mobile-menu[hidden],
+.nav-hamburger [aria-expanded="true"] svg:last-child,
+.nav-hamburger [aria-expanded="false"] svg:first-child,
+.dark .theme-toggle svg:last-child,
+html:not(.dark) .theme-toggle svg:first-child { display: none; }

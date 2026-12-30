@@ -58,29 +58,26 @@ export function Nav() {
             <ThemeToggle />
             <button
               onClick={() => setMenuOpen(o => !o)}
+              aria-expanded={menuOpen}
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               className="nav-icon-btn"
             >
-              {menuOpen ? (
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
                 </svg>
-              ) : (
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>
                 </svg>
-              )}
             </button>
           </div>
         </div>
       </nav>
 
-      {menuOpen && (
-        <div className="nav-mobile-menu">
+      <div hidden={!menuOpen} className="nav-mobile-menu">
           {links.map(({ href, label, isActive }) => {
             const active = isActive(pathname);
             return (
-              <Link prefetch={false} key={href} href={href} className={`nav-mobile-link${active ? " nav-link-active" : ""}`}>
+              <Link prefetch={false} key={href} href={href} onClick={() => setMenuOpen(false)} className={`nav-mobile-link${active ? " nav-link-active" : ""}`}>
                 {label}
               </Link>
             );
@@ -88,8 +85,7 @@ export function Nav() {
           <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className="nav-mobile-link">
             Resume
           </a>
-        </div>
-      )}
+      </div>
     </div>
   );
 }

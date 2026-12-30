@@ -17,5 +17,5 @@ function subscribe(cb: () => void) {
 /** Live Mumbai time (IST, HH:MM). Renders a placeholder on the server to avoid a hydration mismatch. */
 export function LocalTime() {
   const time = useSyncExternalStore(subscribe, () => fmt.format(new Date()), () => "--:--");
-  return <span style={{ fontVariantNumeric: "tabular-nums" }}>{time}</span>;
+  return <span data-mumbai-time="" style={{ fontVariantNumeric: "tabular-nums" }}>{time}</span>;
 }

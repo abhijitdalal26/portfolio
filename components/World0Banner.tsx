@@ -1,56 +1,24 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { preload } from "react-dom";
+import { watchBanner } from "@/lib/banner-playback";
 import styles from "./World0Banner.module.css";
 
 export function World0Banner() {
-  preload("/world0-preview.webp", { as: "image", fetchPriority: "high" });
   const video = useRef<HTMLVideoElement>(null);
 
-  useEffect(() => {
-    const clip = video.current!;
-    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let visible = false;
-    let ready = document.readyState === "complete";
-    function loaded() {
-      ready = true;
-      sync();
-    }
-
-    function sync() {
-      if (ready && visible && !document.hidden && !motion.matches) {
-        // Autoplay policies may leave the still preview in place.
-        void clip.play().catch(() => {});
-      } else {
-        clip.pause();
-      }
-    }
-
-    const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting;
-      sync();
-    });
-    observer.observe(clip);
-    window.addEventListener("load", loaded);
-    document.addEventListener("visibilitychange", sync);
-    motion.addEventListener("change", sync);
-    return () => {
-      observer.disconnect();
-      window.removeEventListener("load", loaded);
-      document.removeEventListener("visibilitychange", sync);
-      motion.removeEventListener("change", sync);
-      clip.pause();
-    };
-  }, []);
+  useEffect(() => watchBanner(video.current!), []);
 
   return (
     <section id="world0" className={styles.banner} aria-label="World0">
+      <picture>
+        <source media="(max-width: 480px)" type="image/avif" srcSet="/world0-mobile.avif" />
+        <img src="/world0-preview.webp" fetchPriority="high" alt="" width={1120} height={630} />
+      </picture>
       <video
         ref={video}
         aria-hidden="true"
         muted loop playsInline preload="none"
-        poster="/world0-preview.webp"
       >
         <source media="(max-width: 480px)" src="/world0-mobile-v1-av1.mp4" type='video/mp4; codecs="av01.0.04M.08"' />
         <source media="(max-width: 480px)" src="/world0-mobile-v1.mp4" type="video/mp4" />

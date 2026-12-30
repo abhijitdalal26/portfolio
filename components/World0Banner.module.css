@@ -10,7 +10,7 @@
   color: white;
 }
 
-.banner video {
+.banner :is(video, picture img) {
   position: absolute;
   top: 0;
   right: 0;
@@ -63,14 +63,14 @@
 .banner :focus-visible { outline-color: white; }
 
 @media (min-width: 761px) and (max-width: 1000px) {
-  .banner video { width: 66%; object-position: 58% center; }
+  .banner :is(video, picture img) { width: 66%; object-position: 58% center; }
   .copy { background: linear-gradient(90deg, var(--sea) 34%, #05273bce 42%, transparent 64%); }
   .banner p { max-width: 45%; }
 }
 
 @media (max-width: 760px) {
   .banner { border-radius: 18px; }
-  .banner video {
+  .banner :is(video, picture img) {
     width: 100%;
     height: clamp(226px, 58vw, 360px);
     object-position: 64% 75%;
@@ -83,3 +83,5 @@
   .banner p { max-width: 42ch; }
   .explore { margin-top: 20px; }
 }
+
+.banner video:not([data-started]) { opacity: 0; }

@@ -1,21 +1,8 @@
-"use client";
-
-import { useEffect, useState } from "react";
-
 export function AnimatedSignature() {
-  const [drawn, setDrawn] = useState(false);
-
-  useEffect(() => {
-    const t = setTimeout(() => setDrawn(true), 250);
-    return () => clearTimeout(t);
-  }, []);
-
-  const seg = (delay: number, duration = 0.8) => ({
+  const seg = (delay: number, duration: number) => ({
     strokeDasharray: "1",
-    strokeDashoffset: drawn ? 0 : 1,
-    transition: drawn
-      ? `stroke-dashoffset ${duration}s cubic-bezier(0.4,0,0.2,1) ${delay}s`
-      : "none",
+    animationDuration: duration + "s",
+    animationDelay: (delay + .25) + "s",
   });
 
   const base = {
